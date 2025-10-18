@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@layer base {
+    body,html {
+        @apply h-full;
+    }
+
+    #root {
+        @apply h-full;
+    }
+}
