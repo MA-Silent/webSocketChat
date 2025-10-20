@@ -1,4 +1,4 @@
-# bun-react-tailwind-template
+# Websocket Chat
 
 To install dependencies:
 
